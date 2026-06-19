@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:scallop_flutter_reactive_ble/flutter_reactive_ble.dart';
+import 'package:flutter_reactive_ble/flutter_reactive_ble.dart';
 import 'package:flutter_reactive_ble_example/src/ble/ble_device_connector.dart';
 import 'package:flutter_reactive_ble_example/src/ui/device_detail/device_log_tab.dart';
 import 'package:provider/provider.dart';
@@ -32,7 +32,7 @@ class _DeviceDetail extends StatelessWidget {
   @override
   Widget build(BuildContext context) => PopScope(
         canPop: true,
-        onPopInvoked: (_) async {
+        onPopInvokedWithResult: (_, __) async {
           disconnect(device.id);
         },
         child: DefaultTabController(

@@ -1,25 +1,22 @@
-## 6.0.3 - 2026-04-20
+## 6.1.0
 
-### Changed
-- Update Android `compileSdkVersion` and `targetSdkVersion` to 34 ([45c6468](https://github.com/fum-is-chum/flutter_reactive_ble/commit/45c64688262b328d4e62213fdb4fe383a7bb481a))
+* Re-synced onto upstream flutter_reactive_ble 5.5.0: Swift Package Manager support for iOS and macOS (#921/#932), protobuf 6.0.0 (#923), and the index-out-of-range crash fix when filtering services/characteristics (#919).
+* Retains the scallop_ package rename and pins Android compileSdk to 34 for AGP 8 AndroidX compatibility.
 
-## 6.0.2 - 2026-03-18
+## 5.5.0
 
-### Fixed
-- Fix Swift bridging header import to use renamed module name `scallop_reactive_ble_mobile` ([498e29a](https://github.com/fum-is-chum/flutter_reactive_ble/commit/498e29a64fbfd28696063bfa19df2acdd41c9d2e))
+* Added Swift Package Manager support #921
 
-## 6.0.1
+## 5.4.2
 
-* Patch version bump for all packages.
-
-## 6.0.0 - 2026-03-17
-
-### Changed
-- Rename podspec from `reactive_ble_mobile` to `scallop_reactive_ble_mobile` and update homepage/author to Scallop Labs ([0c4c89e](https://github.com/fum-is-chum/flutter_reactive_ble/commit/0c4c89e512fd80017760539c972264dc9c164e38))
+* Update to Gradle distribution 8.4 #904
+* Bump protobuf to 6.0.0 #923 (and #916)
 
 ## 5.4.1
 
-* Keep package version aligned with `reactive_ble_platform_interface`.
+* Prevent index out of range crash when filtering services and characteristics #919
+* Improve stack trace of exceptions from read(Characteristic) #896
+* Upgraded protobuf to v3 and upgraded the android example to fix the deprecated imperative apply of gradle plugins #871
 
 ## 5.4.0
 
@@ -93,3 +90,4 @@
 ## 4.0.0
 
 * Initial Open Source release.
+

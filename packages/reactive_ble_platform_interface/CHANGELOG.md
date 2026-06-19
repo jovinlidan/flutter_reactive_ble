@@ -1,17 +1,22 @@
-## 6.0.1
+## 6.1.0
 
-* Patch version bump for all packages.
+* Re-synced onto upstream flutter_reactive_ble 5.5.0.
+* Retains the scallop_ package rename.
 
-## 6.0.0
+## 5.5.0
 
-* Keep package version aligned with `reactive_ble_mobile`.
+* Added Swift Package Manager support #921
+
+## 5.4.2
+
+* Update to Gradle distribution 8.4 #904
+* Bump protobuf to 6.0.0 #923 (and #916)
 
 ## 5.4.1
 
-* Rename package to `scallop_reactive_ble_platform_interface`.
-* Add fork attribution and downstream package metadata for publishing.
-* Preserve credit to original `flutter_reactive_ble` authors and BSD license.
-* Keep version lineage from upstream `5.4.0`.
+* Prevent index out of range crash when filtering services and characteristics #919
+* Improve stack trace of exceptions from read(Characteristic) #896
+* Upgraded protobuf to v3 and upgraded the android example to fix the deprecated imperative apply of gradle plugins #871
 
 ## 5.4.0
 

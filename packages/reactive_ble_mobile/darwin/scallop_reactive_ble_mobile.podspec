@@ -9,14 +9,13 @@ Bluetooth Low Energy (BLE) Flutter plug-in
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Scallop Labs' => 'alvin@scallop.io' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  s.source_files = 'scallop_reactive_ble_mobile/Sources/scallop_reactive_ble_mobile/**/*.swift'
   s.dependency 'Protobuf', '~> 3.5'
   s.dependency 'SwiftProtobuf', '~> 1.0'
   s.ios.dependency 'Flutter'
   s.osx.dependency 'FlutterMacOS'
-  s.ios.deployment_target = '11.0'
-  s.osx.deployment_target = '10.13'
+  s.ios.deployment_target = '13.0'
+  s.osx.deployment_target = '10.15'
   s.pod_target_xcconfig = { 'GCC_PREPROCESSOR_DEFINITIONS' => '$(inherited) GPB_USE_PROTOBUF_FRAMEWORK_IMPORTS=1' }
   s.swift_version       = '4.2'
 end
